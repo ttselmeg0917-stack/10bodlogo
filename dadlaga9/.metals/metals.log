@@ -1,0 +1,452 @@
+2026.06.09 03:22:46 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\User\Desktop\dadlaga9' for client Visual Studio Code 1.123.0.
+2026.06.09 03:22:46 INFO  Memory monitor started
+2026.06.09 03:22:46 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.09 03:22:46 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:22:47 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:26:24 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:26:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:26:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 3:26:25 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+2026.06.09 03:26:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:26:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:26:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:26:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:26:27 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:26:28 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:26:28 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:26:28 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:27:31 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:32 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java
+2026.06.09 03:27:31 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:32 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:31 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:33 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:33 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:33 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:38 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java
+2026.06.09 03:27:38 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:39 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:39 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:41 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java
+2026.06.09 03:27:41 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:27:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:12 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:28:12 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:12 INFO  Shutting down server
+2026.06.09 03:28:12 INFO  Memory monitor stopped
+2026.06.09 03:28:12 INFO  shutting down Metals
+2026.06.09 03:28:13 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.09 03:28:12 INFO  Exiting server
+2026.06.09 03:28:13 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.lang.Thread.run(Thread.java:1474)
+
+2026.06.09 03:28:32 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\User\Desktop\dadlaga9' for client Visual Studio Code 1.123.0.
+2026.06.09 03:28:32 INFO  Memory monitor started
+2026.06.09 03:28:36 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.09 03:28:36 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 09, 2026 3:28:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.06.09 03:28:36 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:36 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 09, 2026 3:28:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+Jun 09, 2026 3:28:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+Jun 09, 2026 3:28:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9
+Jun 09, 2026 3:28:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+Jun 09, 2026 3:28:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+2026.06.09 03:28:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 09, 2026 3:28:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19
+2026.06.09 03:28:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 09, 2026 3:28:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 20
+2026.06.09 03:28:41 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:41 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:41 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+Jun 09, 2026 3:28:41 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 22
+Jun 09, 2026 3:28:41 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.06.09 03:28:41 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:42 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:42 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:44 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java
+2026.06.09 03:28:44 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:28:48 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:29:25 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java
+2026.06.09 03:29:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:27 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:27 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:27 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:28 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:29 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:29 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:29 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:29 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:29 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:29 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:29 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:29 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:29 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:31 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:31 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:31 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:31 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:31 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:33 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:34 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java
+2026.06.09 03:29:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:29:35 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:33:09 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:33:09 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:33:09 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:33:09 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:33:09 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:33:09 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:33:15 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:33:15 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java
+2026.06.09 03:33:15 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:33:15 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:33:15 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:33:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:33:20 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:33:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:33:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:33:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:36:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:36:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:36:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:36:35 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:36:36 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:36:36 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:36:36 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:36:37 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:36:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:36:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:39:06 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:39:06 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:39:06 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:39:07 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:39:08 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:39:08 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:39:08 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:39:09 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:39:09 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:39:09 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:41:51 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:41:51 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:41:51 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:41:52 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:41:52 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:41:52 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:41:52 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:41:54 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:41:54 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:41:54 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:42:29 INFO  Shutting down server
+2026.06.09 03:42:29 INFO  Memory monitor stopped
+2026.06.09 03:42:29 INFO  shutting down Metals
+2026.06.09 03:42:29 INFO  Exiting server
+2026.06.09 03:42:54 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\User\Desktop\dadlaga9' for client Visual Studio Code 1.123.0.
+2026.06.09 03:42:54 INFO  Memory monitor started
+2026.06.09 03:42:55 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.09 03:42:55 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+Jun 09, 2026 3:42:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+Jun 09, 2026 3:42:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.06.09 03:42:55 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:42:56 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+Jun 09, 2026 3:42:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+2026.06.09 03:42:55 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:42:55 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:42:56 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:42:58 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:42:58 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:42:58 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:42:58 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 3:42:58 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17
+Jun 09, 2026 3:42:58 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18
+2026.06.09 03:42:58 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:42:59 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:43:00 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:43:00 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:43:00 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 3:43:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+2026.06.09 03:43:01 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:43:01 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 3:43:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 29
+Jun 09, 2026 3:43:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+2026.06.09 03:43:01 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:43:01 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:43:01 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 3:43:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 32
+Jun 09, 2026 3:43:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 33
+2026.06.09 03:43:02 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:43:02 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:43:03 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:43:08 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:10 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\module-info.java. Using fallback presentation compiler.
+2026.06.09 03:47:10 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\module-info.java. Using fallback presentation compiler.
+2026.06.09 03:47:10 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\module-info.java. Using fallback presentation compiler.
+2026.06.09 03:47:12 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\module-info.java. Using fallback presentation compiler.
+2026.06.09 03:47:12 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\SecondaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:12 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\SecondaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:12 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\SecondaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:13 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:13 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:47:13 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:13 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:13 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:15 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:47:15 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:47:15 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:47:15 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:47:15 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:47:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:47:20 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java
+2026.06.09 03:47:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:47:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:47:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:47:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\App.java. Using fallback presentation compiler.
+2026.06.09 03:47:23 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:23 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:47:23 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:23 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:23 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:47:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:51:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:40 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java
+2026.06.09 03:51:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:45 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:45 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:45 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:46 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:47 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:47 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:47 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:48 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java
+2026.06.09 03:51:48 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:51:49 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:52:24 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:52:24 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:52:24 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:52:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:52:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:52:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:52:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:52:27 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java. Using fallback presentation compiler.
+2026.06.09 03:52:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:30 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:52:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:30 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:32 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:34 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:35 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:35 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:36 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:36 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:38 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:38 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:37 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:38 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:38 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:38 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:40 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:41 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:41 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:43 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:44 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:43 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:43 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:44 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:43 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:44 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:45 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:45 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:52:52 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:53:22 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java
+2026.06.09 03:53:22 WARN  no build target for: C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\Controller.java
+2026.06.09 03:53:22 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 03:53:22 INFO  Shutting down server
+2026.06.09 03:53:22 INFO  Memory monitor stopped
+2026.06.09 03:53:22 INFO  shutting down Metals
+2026.06.09 03:53:22 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.09 03:53:22 INFO  Exiting server
+2026.06.09 03:53:22 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.lang.Thread.run(Thread.java:1474)
+
+2026.06.09 10:51:55 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\User\Desktop\dadlaga9' for client Visual Studio Code 1.123.0.
+2026.06.09 10:51:55 INFO  Memory monitor started
+2026.06.09 10:52:00 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.09 10:52:00 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:00 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:00 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:00 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 10:52:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+Jun 09, 2026 10:52:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+2026.06.09 10:52:00 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 10:52:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+2026.06.09 10:52:01 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 10:52:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12
+2026.06.09 10:52:01 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:02 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:03 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 10:52:03 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19
+2026.06.09 10:52:03 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:03 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 10:52:03 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 20
+2026.06.09 10:52:03 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:03 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:03 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 10:52:03 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 22
+Jun 09, 2026 10:52:03 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.06.09 10:52:04 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:05 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:52:10 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 10:59:04 INFO  Shutting down server
+2026.06.09 10:59:04 INFO  Memory monitor stopped
+2026.06.09 10:59:04 INFO  shutting down Metals
+2026.06.09 10:59:04 INFO  Exiting server
+2026.06.09 10:59:04 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.lang.Thread.run(Thread.java:1474)
+
+2026.06.09 12:49:19 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\User\Desktop\dadlaga9' for client Visual Studio Code 1.123.0.
+2026.06.09 12:49:19 INFO  Memory monitor started
+2026.06.09 12:49:20 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.09 12:49:20 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:22 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:22 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:22 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:22 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 12:49:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9
+2026.06.09 12:49:22 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:24 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 12:49:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16
+2026.06.09 12:49:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 12:49:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18
+2026.06.09 12:49:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+Jun 09, 2026 12:49:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 20
+Jun 09, 2026 12:49:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 21
+2026.06.09 12:49:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:26 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:27 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 12:49:32 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 13:15:23 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 13:15:23 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 13:15:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 13:15:25 INFO  no build target found for C:\Users\User\Desktop\dadlaga9\dadlaga9\src\main\java\com\example\PrimaryController.java. Using fallback presentation compiler.
+2026.06.09 14:20:32 INFO  Shutting down server
+2026.06.09 14:20:32 INFO  Memory monitor stopped
+2026.06.09 14:20:32 INFO  shutting down Metals
+2026.06.09 14:20:32 INFO  Exiting server
+2026.06.09 14:20:32 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.lang.Thread.run(Thread.java:1474)
+
